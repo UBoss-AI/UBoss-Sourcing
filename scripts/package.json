@@ -21,12 +21,12 @@
     "check:i18n": "node check-i18n.mjs"
   },
   "devDependencies": {
-    "deepl-node": "^1.19.0"
+    "deepl-node": "^1.29.0"
   },
   "overrides": {
     "adm-zip": "^0.6.1"
   },
   "dependencies": {
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   }
 }
